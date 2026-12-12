@@ -217,6 +217,17 @@ await step("settings: neural voice consent names every host", `document.querySel
     if (!text.includes(host)) throw new Error('consent text misses ' + host);
   }
   document.querySelector('.modal-foot .btn:not(.primary)').click();`);
+await step("settings: categories switch and search finds rows across them", `document.querySelector('[data-nav="settings"]').click();
+  document.querySelector('[data-tab="keyboard"]').click();
+  if (document.querySelector('#pane-keyboard').hidden || !document.querySelector('#pane-general').hidden) throw new Error('tab switch failed');
+  const s = document.querySelector('#settingsSearch');
+  s.value = 'backup'; s.dispatchEvent(new Event('input'));
+  const visible = [...document.querySelectorAll('.settings-pane')].filter((p) => !p.hidden).map((p) => p.dataset.pane);
+  if (!visible.includes('data')) throw new Error('search did not find backup: ' + visible.join());
+  s.value = 'zzzz'; s.dispatchEvent(new Event('input'));
+  if (document.querySelector('.settings-empty').hidden) throw new Error('no-results message missing');
+  s.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
+  if (s.value || document.querySelector('#pane-keyboard').hidden) throw new Error('escape did not restore the category');`);
 await step("settings: open inbox row", `document.querySelector('[data-nav="settings"]').click(); if (!document.querySelector('[data-act="inbox"]')) throw new Error('missing');`);
 
 ws.close();
