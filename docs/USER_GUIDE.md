@@ -72,13 +72,19 @@ DREM reads aloud with the voices installed in Windows. For Russian and Ukrainian
 
 ## Settings
 
-- **Abfrage:** until which phase multiple choice is used, when and how spelling practice happens, the writing help in phase 3, directions, answer tolerance.
-- **Lernsystem:** intervals per phase, behaviour on wrong answers, repetition within a round, cards per round.
-- **Daten & Datenschutz:** data folder, full backup and restore, version.
+Settings are split into categories on the left; the search box above them finds a setting across all categories (Esc clears it). Changes are saved immediately.
+
+- **Darstellung** (*Appearance*): interface language, colour scheme.
+- **Lernsystem** (*Learning system*): intervals per phase, behaviour on wrong answers, repetition within a round, cards per round.
+- **Abfrage** (*Questions*): until which phase multiple choice is used, directions, answer tolerance.
+- **Schreibtraining** (*Spelling practice*): when and how words are written after the choice, the writing help before free writing.
+- **Sprachausgabe** (*Speech*): on/off, auto-play, speed, voice per language, neural voices.
+- **Tastatur** (*Keyboard*): your keyboard, typing in other scripts, layout per language.
+- **Daten & Datenschutz** (*Data & privacy*): data folder, Claude inbox, full backup and restore.
 
 ## Backups and moving to another computer
 
-1. *Einstellungen → Sicherung exportieren* on the old computer.
+1. *Einstellungen → Daten & Datenschutz → Sicherung exportieren* on the old computer.
 2. Install DREM on the new computer, *Wiederherstellen …* and select the file.
 
 Automatic backups are in `%APPDATA%\Lernsystem\backups`.
