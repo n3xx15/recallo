@@ -510,6 +510,7 @@ button.twisty:hover { background: var(--surface-hover); color: var(--text); }
 .settings-nav .nav-item[aria-selected="true"] { background: var(--surface); box-shadow: var(--shadow); font-weight: 600; }
 .settings-nav .nav-item[aria-selected="true"]::before { content: ""; position: absolute; left: 0; top: 9px; bottom: 9px; width: 3px; border-radius: 2px; background: var(--accent); }
 .settings-nav .nav-item:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.settings-panes [hidden] { display: none !important; }
 .settings-version { padding: 4px 12px; }
 .settings-nav .nav-item.dim { opacity: .45; }
 .pane-title { font-size: 20px; margin: 0; }

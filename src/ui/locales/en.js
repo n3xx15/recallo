@@ -159,7 +159,7 @@ export default {
     writing: "Spelling practice", writingDesc: "Memorise words and learn to write them step by step.",
     keyboardDesc: "On-screen keyboard and typing in other scripts.",
     dataDesc: "Storage location, backups and the inbox for the Claude connector.",
-    search: "Search settings", noResults: "No matching setting.",
+    search: "Find a setting", noResults: "No matching setting.",
     rounds: "Study rounds", choiceGroup: "Answer format", matchingGroup: "Checking answers",
     spellingGroup: "After the choice", scaffoldGroup: "Transition to free writing", backupGroup: "Backup",
     savedImmediately: "Changes are saved immediately.", auto: "Automatic",

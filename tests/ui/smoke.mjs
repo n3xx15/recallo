@@ -224,6 +224,8 @@ await step("settings: categories switch and search finds rows across them", `doc
   s.value = 'backup'; s.dispatchEvent(new Event('input'));
   const visible = [...document.querySelectorAll('.settings-pane')].filter((p) => !p.hidden).map((p) => p.dataset.pane);
   if (!visible.includes('data')) throw new Error('search did not find backup: ' + visible.join());
+  const shown = [...document.querySelectorAll('.settings-pane .set-row')].filter((r) => r.offsetParent);
+  if (!shown.length || shown.some((r) => !/backup/i.test(r.textContent))) throw new Error('rows without a match are visible');
   s.value = 'zzzz'; s.dispatchEvent(new Event('input'));
   if (document.querySelector('.settings-empty').hidden) throw new Error('no-results message missing');
   s.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));

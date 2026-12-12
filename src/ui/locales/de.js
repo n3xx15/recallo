@@ -159,7 +159,7 @@ export default {
     writing: "Schreibtraining", writingDesc: "Wörter einprägen und Schritt für Schritt selbst schreiben.",
     keyboardDesc: "Bildschirmtastatur und Tippen in fremden Schriften.",
     dataDesc: "Speicherort, Sicherungen und der Eingang für den Claude-Connector.",
-    search: "Einstellungen durchsuchen", noResults: "Keine passende Einstellung gefunden.",
+    search: "Einstellung suchen", noResults: "Keine passende Einstellung gefunden.",
     rounds: "Lernrunden", choiceGroup: "Antwortform", matchingGroup: "Antworten prüfen",
     spellingGroup: "Nach der Auswahl", scaffoldGroup: "Übergang zum freien Schreiben", backupGroup: "Sicherung",
     savedImmediately: "Änderungen werden sofort gespeichert.", auto: "Automatisch",
